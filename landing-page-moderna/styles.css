@@ -1,0 +1,1022 @@
+/* ========================================
+   LANDING PAGE WELLEVELTON - ESTILOS PERSONALIZADOS
+   ======================================== */
+
+/* Importação da fonte Inter do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* ========================================
+   VARIÁVEIS CSS - PALETA DE CORES VIBRANTES
+   ======================================== */
+:root {
+    /* Cores vibrantes principais */
+    --vibrant-blue: #3b82f6;
+    --vibrant-blue-dark: #2563eb;
+    --vibrant-purple: #8b5cf6;
+    --vibrant-purple-dark: #7c3aed;
+    --vibrant-pink: #ec4899;
+    --vibrant-pink-dark: #db2777;
+    --vibrant-orange: #f97316;
+    --vibrant-orange-dark: #ea580c;
+    --vibrant-yellow: #eab308;
+    --vibrant-yellow-dark: #ca8a04;
+    --vibrant-green: #10b981;
+    --vibrant-green-dark: #059669;
+    
+    /* Gradientes vibrantes */
+    --gradient-vibrant-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --gradient-vibrant-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    --gradient-vibrant-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    --gradient-vibrant-4: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+    --gradient-vibrant-5: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+    --gradient-vibrant-6: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    
+    /* Cores de fundo vibrantes */
+    --bg-vibrant-1: #f0f9ff;
+    --bg-vibrant-2: #fdf2f8;
+    --bg-vibrant-3: #f0fdf4;
+    --bg-vibrant-4: #fef3c7;
+    --bg-vibrant-5: #fef2f2;
+    --bg-vibrant-6: #f3e8ff;
+    
+    /* Cores do modo escuro */
+    --dark-bg-primary: #0f172a;
+    --dark-bg-secondary: #1e293b;
+    --dark-bg-tertiary: #334155;
+    --dark-text-primary: #f8fafc;
+    --dark-text-secondary: #cbd5e1;
+    --dark-text-muted: #94a3b8;
+    --dark-border: #475569;
+    --dark-shadow: rgba(0, 0, 0, 0.3);
+    
+    /* Transições suaves */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+}
+
+/* ========================================
+   CONFIGURAÇÕES GLOBAIS E RESET
+   ======================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Aplicar fonte Inter em todo o site */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+    color: #374151;
+    background-color: #ffffff;
+    
+    /* Transições suaves para mudança de tema */
+    transition: background-color var(--transition-normal), 
+                color var(--transition-normal), 
+                border-color var(--transition-normal), 
+                box-shadow var(--transition-normal);
+}
+
+/* ========================================
+   MODO ESCURO - ESTILOS COMPLETOS
+   ======================================== */
+.dark-mode {
+    /* Fundo principal */
+    background-color: var(--dark-bg-primary) !important;
+    color: var(--dark-text-primary) !important;
+}
+
+/* Header no modo escuro */
+.dark-mode header {
+    background-color: var(--dark-bg-secondary) !important;
+    border-bottom: 1px solid var(--dark-border) !important;
+    backdrop-filter: blur(10px);
+}
+
+/* Links de navegação no modo escuro */
+.dark-mode .nav-link {
+    color: var(--dark-text-secondary) !important;
+}
+
+.dark-mode .nav-link:hover {
+    color: var(--vibrant-blue) !important;
+}
+
+/* Links mobile no modo escuro */
+.dark-mode .mobile-nav-link {
+    color: var(--dark-text-secondary) !important;
+}
+
+.dark-mode .mobile-nav-link:hover {
+    color: var(--vibrant-blue) !important;
+    background-color: var(--dark-bg-tertiary) !important;
+}
+
+/* Seções no modo escuro */
+.dark-mode section {
+    background-color: var(--dark-bg-primary) !important;
+}
+
+.dark-mode .bg-white {
+    background-color: var(--dark-bg-secondary) !important;
+}
+
+/* Textos no modo escuro */
+.dark-mode h1, .dark-mode h2, .dark-mode h3, .dark-mode h4, .dark-mode h5, .dark-mode h6 {
+    color: var(--dark-text-primary) !important;
+}
+
+/* Nome específico no modo escuro */
+.dark-mode .text-gray-900 {
+    color: var(--dark-text-primary) !important;
+}
+
+/* Garantir que textos com gradientes sejam visíveis no modo escuro */
+.dark-mode .bg-gradient-to-r {
+    background-clip: text !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    color: transparent !important;
+}
+
+.dark-mode p {
+    color: var(--dark-text-secondary) !important;
+}
+
+.dark-mode .text-gray-600 {
+    color: var(--dark-text-muted) !important;
+}
+
+.dark-mode .text-gray-500 {
+    color: var(--dark-text-muted) !important;
+}
+
+/* Cards e elementos no modo escuro */
+.dark-mode .service-card,
+.dark-mode .portfolio-card {
+    background-color: var(--dark-bg-secondary) !important;
+    border: 1px solid var(--dark-border) !important;
+    box-shadow: 0 4px 6px var(--dark-shadow) !important;
+}
+
+.dark-mode .service-card:hover,
+.dark-mode .portfolio-card:hover {
+    box-shadow: 0 8px 25px var(--dark-shadow) !important;
+    transform: translateY(-5px);
+}
+
+/* Formulários no modo escuro */
+.dark-mode .form-input {
+    background-color: var(--dark-bg-tertiary) !important;
+    border-color: var(--dark-border) !important;
+    color: var(--dark-text-primary) !important;
+}
+
+.dark-mode .form-input:focus {
+    border-color: var(--vibrant-blue) !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+.dark-mode .form-input::placeholder {
+    color: var(--dark-text-muted) !important;
+}
+
+/* Botões no modo escuro */
+.dark-mode .btn-secondary {
+    background-color: var(--dark-bg-tertiary) !important;
+    color: var(--dark-text-primary) !important;
+    border-color: var(--dark-border) !important;
+}
+
+.dark-mode .btn-secondary:hover {
+    background-color: var(--vibrant-blue) !important;
+    color: white !important;
+}
+
+/* Footer no modo escuro */
+.dark-mode footer {
+    background-color: #000000 !important;
+}
+
+/* ========================================
+   CLASSES DE CORES VIBRANTES
+   ======================================== */
+.bg-vibrant-1 { background-color: var(--bg-vibrant-1); }
+.bg-vibrant-2 { background-color: var(--bg-vibrant-2); }
+.bg-vibrant-3 { background-color: var(--bg-vibrant-3); }
+.bg-vibrant-4 { background-color: var(--bg-vibrant-4); }
+.bg-vibrant-5 { background-color: var(--bg-vibrant-5); }
+.bg-vibrant-6 { background-color: var(--bg-vibrant-6); }
+
+/* Gradientes específicos para modo claro */
+.bg-gradient-to-r.from-vibrant-blue.to-vibrant-purple {
+    background: linear-gradient(to right, var(--vibrant-blue), var(--vibrant-purple)) !important;
+    background-clip: text !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    color: transparent !important;
+}
+
+.bg-gradient-to-r.from-vibrant-purple.to-vibrant-pink {
+    background: linear-gradient(to right, var(--vibrant-purple), var(--vibrant-pink)) !important;
+    background-clip: text !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    color: transparent !important;
+}
+
+.bg-gradient-to-r.from-vibrant-pink.to-vibrant-orange {
+    background: linear-gradient(to right, var(--vibrant-pink), var(--vibrant-orange)) !important;
+    background-clip: text !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    color: transparent !important;
+}
+
+/* Gradientes no modo escuro */
+.dark-mode .bg-gradient-to-r.from-vibrant-blue.to-vibrant-purple {
+    background: linear-gradient(to right, var(--vibrant-blue), var(--vibrant-purple)) !important;
+    background-clip: text !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    color: transparent !important;
+}
+
+.dark-mode .bg-gradient-to-r.from-vibrant-purple.to-vibrant-pink {
+    background: linear-gradient(to right, var(--vibrant-purple), var(--vibrant-pink)) !important;
+    background-clip: text !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    color: transparent !important;
+}
+
+.dark-mode .bg-gradient-to-r.from-vibrant-pink.to-vibrant-orange {
+    background: linear-gradient(to right, var(--vibrant-pink), var(--vibrant-orange)) !important;
+    background-clip: text !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    color: transparent !important;
+}
+
+.text-vibrant-blue { color: var(--vibrant-blue); }
+.text-vibrant-purple { color: var(--vibrant-purple); }
+.text-vibrant-pink { color: var(--vibrant-pink); }
+.text-vibrant-orange { color: var(--vibrant-orange); }
+.text-vibrant-yellow { color: var(--vibrant-yellow); }
+.text-vibrant-green { color: var(--vibrant-green); }
+
+.bg-vibrant-blue { background-color: var(--vibrant-blue); }
+.bg-vibrant-purple { background-color: var(--vibrant-purple); }
+.bg-vibrant-pink { background-color: var(--vibrant-pink); }
+.bg-vibrant-orange { background-color: var(--vibrant-orange); }
+.bg-vibrant-yellow { background-color: var(--vibrant-yellow); }
+.bg-vibrant-green { background-color: var(--vibrant-green); }
+
+/* ========================================
+   ANIMAÇÕES PERSONALIZADAS
+   ======================================== */
+
+/* Animação de entrada suave */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Animação de pulso */
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+/* Animação de flutuação */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Animação de carregamento */
+@keyframes loading {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Animação de rotação */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Animação de entrada vibrante */
+@keyframes vibrantEntrance {
+    0% {
+        opacity: 0;
+        transform: scale(0.8) rotate(-5deg);
+    }
+    50% {
+        opacity: 0.8;
+        transform: scale(1.05) rotate(2deg);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+/* Animação de gradiente deslizante */
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Animação de partículas flutuantes */
+@keyframes float-particle {
+    0%, 100% {
+        transform: translateY(0px) translateX(0px);
+        opacity: 0.6;
+    }
+    25% {
+        transform: translateY(-20px) translateX(10px);
+        opacity: 0.8;
+    }
+    50% {
+        transform: translateY(-40px) translateX(-5px);
+        opacity: 0.4;
+    }
+    75% {
+        transform: translateY(-20px) translateX(-15px);
+        opacity: 0.8;
+    }
+}
+
+/* ========================================
+   CLASSES DE ANIMAÇÃO
+   ======================================== */
+.animate-fadeInUp {
+    animation: fadeInUp 0.5s ease-out forwards;
+}
+
+.animate-fadeInLeft {
+    animation: fadeInLeft 0.5s ease-out forwards;
+}
+
+.animate-fadeInRight {
+    animation: fadeInRight 0.5s ease-out forwards;
+}
+
+.animate-pulse {
+    animation: pulse 2s infinite;
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+.animate-loading {
+    animation: loading 1s linear infinite;
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+.animate-vibrantEntrance {
+    animation: vibrantEntrance 0.8s ease-out forwards;
+}
+
+/* Delays de animação */
+.animation-delay-200 { animation-delay: 0.2s; }
+.animation-delay-400 { animation-delay: 0.4s; }
+.animation-delay-600 { animation-delay: 0.6s; }
+.animation-delay-800 { animation-delay: 0.8s; }
+.animation-delay-1000 { animation-delay: 1s; }
+
+/* ========================================
+   ELEMENTOS DE NAVEGAÇÃO
+   ======================================== */
+.nav-link {
+    color: #374151;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: all var(--transition-normal);
+    position: relative;
+}
+
+.nav-link:hover {
+    color: var(--vibrant-blue);
+    background-color: rgba(59, 130, 246, 0.1);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: var(--gradient-vibrant-1);
+    transition: all var(--transition-normal);
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+    width: 80%;
+}
+
+/* Links mobile */
+.mobile-nav-link {
+    display: block;
+    padding: 0.75rem 1rem;
+    color: #374151;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    transition: all var(--transition-normal);
+}
+
+.mobile-nav-link:hover {
+    color: var(--vibrant-blue);
+    background-color: rgba(59, 130, 246, 0.1);
+}
+
+/* ========================================
+   BOTÕES PERSONALIZADOS
+   ======================================== */
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.875rem 2rem;
+    background: var(--gradient-vibrant-1);
+    color: white;
+    font-weight: 600;
+    border-radius: 0.75rem;
+    text-decoration: none;
+    transition: all var(--transition-normal);
+    border: none;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
+}
+
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.btn-primary:hover::before {
+    left: 100%;
+}
+
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.875rem 2rem;
+    background: transparent;
+    color: var(--vibrant-blue);
+    font-weight: 600;
+    border: 2px solid var(--vibrant-blue);
+    border-radius: 0.75rem;
+    text-decoration: none;
+    transition: all var(--transition-normal);
+    cursor: pointer;
+}
+
+.btn-secondary:hover {
+    background: var(--vibrant-blue);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
+}
+
+/* ========================================
+   CARDS DE SERVIÇOS
+   ======================================== */
+.service-card {
+    padding: 2rem;
+    border-radius: 1.5rem;
+    border: 1px solid rgba(59, 130, 246, 0.1);
+    transition: all var(--transition-normal);
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--gradient-vibrant-1);
+    transform: scaleX(0);
+    transition: transform var(--transition-normal);
+}
+
+.service-card:hover::before {
+    transform: scaleX(1);
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.service-icon {
+    width: 4rem;
+    height: 4rem;
+    background: var(--gradient-vibrant-1);
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin-bottom: 1.5rem;
+    transition: all var(--transition-normal);
+}
+
+.service-card:hover .service-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* ========================================
+   CARDS DE PORTFÓLIO
+   ======================================== */
+.portfolio-card {
+    border-radius: 1.5rem;
+    overflow: hidden;
+    transition: all var(--transition-normal);
+    border: 1px solid rgba(59, 130, 246, 0.1);
+}
+
+.portfolio-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.portfolio-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.portfolio-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    transition: opacity var(--transition-normal);
+}
+
+.portfolio-card:hover .portfolio-image::before {
+    opacity: 1;
+}
+
+/* Tags de tecnologia */
+.tech-tag {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background: var(--vibrant-blue);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 500;
+    border-radius: 1rem;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* ========================================
+   FILTROS DE PORTFÓLIO
+   ======================================== */
+.portfolio-filter {
+    padding: 0.5rem 1.5rem;
+    background: transparent;
+    border: 2px solid var(--vibrant-blue);
+    color: var(--vibrant-blue);
+    border-radius: 2rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+}
+
+.portfolio-filter:hover,
+.portfolio-filter.active {
+    background: var(--vibrant-blue);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   FORMULÁRIOS
+   ======================================== */
+.form-input {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 0.75rem;
+    font-size: 1rem;
+    transition: all var(--transition-normal);
+    background: white;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--vibrant-blue);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.form-input::placeholder {
+    color: #9ca3af;
+}
+
+/* ========================================
+   LINKS SOCIAIS
+   ======================================== */
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    background: var(--gradient-vibrant-1);
+    color: white;
+    border-radius: 0.75rem;
+    text-decoration: none;
+    transition: all var(--transition-normal);
+}
+
+.social-link:hover {
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
+}
+
+/* ========================================
+   ELEMENTOS DECORATIVOS
+   ======================================== */
+
+/* Anel decorativo do hero */
+.hero-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 600px;
+    border: 2px solid rgba(59, 130, 246, 0.1);
+    border-radius: 50%;
+    animation: spin 20s linear infinite;
+}
+
+.hero-ring::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    border: 2px solid transparent;
+    border-top: 2px solid var(--vibrant-blue);
+    border-radius: 50%;
+    animation: spin 10s linear infinite reverse;
+}
+
+/* Fundo animado */
+.animated-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+    opacity: 0.05;
+    z-index: -2;
+    pointer-events: none;
+}
+
+/* Partículas flutuantes */
+.floating-particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: var(--vibrant-blue);
+    border-radius: 50%;
+    animation: float-particle 6s ease-in-out infinite;
+    opacity: 0.6;
+}
+
+.particle:nth-child(2n) {
+    background: var(--vibrant-purple);
+    animation-duration: 8s;
+}
+
+.particle:nth-child(3n) {
+    background: var(--vibrant-pink);
+    animation-duration: 10s;
+}
+
+.particle:nth-child(4n) {
+    background: var(--vibrant-orange);
+    animation-duration: 7s;
+}
+
+/* ========================================
+   ELEMENTOS INTERATIVOS
+   ======================================== */
+
+/* Botão voltar ao topo */
+#backToTop {
+    transition: all var(--transition-normal);
+}
+
+#backToTop.visible {
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Estatísticas com contador */
+.stat-item {
+    opacity: 0;
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.stat-item:nth-child(1) { animation-delay: 0.2s; }
+.stat-item:nth-child(2) { animation-delay: 0.4s; }
+.stat-item:nth-child(3) { animation-delay: 0.6s; }
+
+/* ========================================
+   NOTIFICAÇÕES
+   ======================================== */
+.notification {
+    padding: 1rem 1.5rem;
+    border-radius: 0.75rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+    animation: fadeInRight 0.3s ease-out;
+    max-width: 400px;
+}
+
+.notification.success {
+    background: var(--vibrant-green);
+    color: white;
+}
+
+.notification.error {
+    background: #ef4444;
+    color: white;
+}
+
+.notification.info {
+    background: var(--vibrant-blue);
+    color: white;
+}
+
+.notification.warning {
+    background: var(--vibrant-orange);
+    color: white;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+   ======================================== */
+
+/* Tablets */
+@media (max-width: 768px) {
+    .hero-ring {
+        width: 400px;
+        height: 400px;
+    }
+    
+    .service-card,
+    .portfolio-card {
+        margin-bottom: 1.5rem;
+    }
+    
+    .portfolio-filter {
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+    .hero-ring {
+        width: 300px;
+        height: 300px;
+    }
+    
+    .floating-particles {
+        display: none; /* Desabilitar partículas em mobile para performance */
+    }
+    
+    .btn-primary,
+    .btn-secondary {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.875rem;
+    }
+    
+    .service-card,
+    .portfolio-card {
+        padding: 1.5rem;
+    }
+}
+
+/* ========================================
+   UTILITÁRIOS ADICIONAIS
+   ======================================== */
+
+/* Scroll suave */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Seleção de texto personalizada */
+::selection {
+    background: var(--vibrant-blue);
+    color: white;
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--vibrant-blue);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--vibrant-blue-dark);
+}
+
+/* ========================================
+   ESTADOS DE CARREGAMENTO
+   ======================================== */
+.loading {
+    position: relative;
+    overflow: hidden;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    animation: loading 1.5s infinite;
+}
+
+/* ========================================
+   EFEITOS DE HOVER AVANÇADOS
+   ======================================== */
+
+/* Efeito de brilho nos cards */
+.service-card::after,
+.portfolio-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.service-card:hover::after,
+.portfolio-card:hover::after {
+    left: 100%;
+}
+
+/* Efeito de escala nos ícones */
+.service-icon:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* ========================================
+   ANIMAÇÕES DE ENTRADA POR SCROLL
+   ======================================== */
+.fade-in-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.5s ease-out;
+}
+
+.fade-in-on-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ========================================
+   ESTILOS ESPECÍFICOS PARA MODO ESCURO
+   ======================================== */
+
+/* Scrollbar no modo escuro */
+.dark-mode ::-webkit-scrollbar-track {
+    background: var(--dark-bg-secondary);
+}
+
+.dark-mode ::-webkit-scrollbar-thumb {
+    background: var(--vibrant-blue);
+}
+
+.dark-mode ::-webkit-scrollbar-thumb:hover {
+    background: var(--vibrant-blue-dark);
+}
+
+/* Seleção no modo escuro */
+.dark-mode ::selection {
+    background: var(--vibrant-blue);
+    color: var(--dark-text-primary);
+}
+
+
+
+/* ========================================
+   FIM DOS ESTILOS
+   ======================================== */ 

@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wellevelton - Desenvolvedor Full Stack & Consultor Digital</title>
+    
+    <!-- Meta tags para SEO e compartilhamento social -->
+    <meta name="description" content="Wellevelton - Desenvolvedor Full Stack experiente, consultor digital e especialista em transformação digital. Soluções inovadoras para seu negócio.">
+    <meta name="keywords" content="desenvolvedor full stack, consultor digital, transformação digital, desenvolvimento web, tecnologia">
+    <meta property="og:title" content="Wellevelton - Desenvolvedor Full Stack & Consultor Digital">
+    <meta property="og:description" content="Soluções inovadoras em tecnologia e transformação digital">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 font-inter">
+    <!-- Container para partículas flutuantes animadas -->
+    <div id="particles" class="floating-particles"></div>
+    
+    <!-- Fundo animado com gradiente vibrante -->
+    <div class="animated-bg"></div>
+    
+    <!-- Header/Navegação Principal -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-200 transition-all duration-300">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Nome -->
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-gray-900">
+                        Wellevelton
+                    </h1>
+                </div>
+                
+                <!-- Menu de navegação desktop -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link">Início</a>
+                    <a href="#about" class="nav-link">Sobre</a>
+                    <a href="#services" class="nav-link">Serviços</a>
+                    <a href="#portfolio" class="nav-link">Portfólio</a>
+                    <a href="#contact" class="nav-link">Contato</a>
+                    
+                    <!-- Botão de modo escuro para desktop -->
+                    <button id="darkModeToggle" class="text-gray-700 hover:text-vibrant-blue px-3 py-2 rounded-md text-sm font-medium transition-colors" title="Alternar modo escuro">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+                
+                <!-- Menu mobile -->
+                <div class="md:hidden flex items-center space-x-2">
+                    <!-- Botão de modo escuro para mobile -->
+                    <button id="darkModeToggleMobile" class="text-gray-700 hover:text-vibrant-blue focus:outline-none focus:text-vibrant-blue" title="Alternar modo escuro">
+                        <i class="fas fa-moon text-xl"></i>
+                    </button>
+                    
+                    <!-- Botão do menu hambúrguer -->
+                    <button class="mobile-menu-button text-gray-700 hover:text-vibrant-blue focus:outline-none focus:text-vibrant-blue">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Menu mobile expandido -->
+            <div class="mobile-menu hidden md:hidden">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                    <a href="#home" class="mobile-nav-link">Início</a>
+                    <a href="#about" class="mobile-nav-link">Sobre</a>
+                    <a href="#services" class="mobile-nav-link">Serviços</a>
+                    <a href="#portfolio" class="mobile-nav-link">Portfólio</a>
+                    <a href="#contact" class="mobile-nav-link">Contato</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Seção Hero - Apresentação principal -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden pt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <!-- Anel decorativo animado -->
+            <div class="hero-ring"></div>
+            
+            <!-- Conteúdo principal -->
+            <div class="relative z-10">
+                <!-- Badge de status -->
+                <div class="inline-flex items-center px-4 py-2 rounded-full bg-vibrant-blue/10 text-vibrant-blue text-sm font-medium mb-8 animate-fadeInUp">
+                    <span class="w-2 h-2 bg-vibrant-blue rounded-full mr-2 animate-pulse"></span>
+                    Disponível para novos projetos
+                </div>
+                
+                <!-- Título principal com efeito de digitação -->
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 animate-fadeInUp">
+                    <span class="text-gray-900">
+                        Wellevelton
+                    </span>
+                </h1>
+                
+                <!-- Subtítulo animado -->
+                <p class="text-xl md:text-2xl text-gray-600 mb-8 animate-fadeInUp animation-delay-200">
+                    Desenvolvedor Full Stack & Consultor Digital
+                </p>
+                
+                <!-- Descrição -->
+                <p class="text-lg text-gray-500 max-w-3xl mx-auto mb-12 animate-fadeInUp animation-delay-400">
+                    Transformando ideias em soluções digitais inovadoras. Especialista em desenvolvimento web, 
+                    consultoria tecnológica e estratégias de transformação digital para empresas.
+                </p>
+                
+                <!-- Botões de ação -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fadeInUp animation-delay-600">
+                    <a href="#contact" class="btn-primary">
+                        <i class="fas fa-rocket mr-2"></i>
+                        Iniciar Projeto
+                    </a>
+                    <a href="#portfolio" class="btn-secondary">
+                        <i class="fas fa-eye mr-2"></i>
+                        Ver Portfólio
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Estatísticas flutuantes -->
+            <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex space-x-8 text-center">
+                <div class="stat-item">
+                    <div class="text-2xl font-bold text-vibrant-blue counter" data-target="150">0</div>
+                    <div class="text-sm text-gray-500">Projetos Concluídos</div>
+                </div>
+                <div class="stat-item">
+                    <div class="text-2xl font-bold text-vibrant-purple counter" data-target="8">0</div>
+                    <div class="text-sm text-gray-500">Anos de Experiência</div>
+                </div>
+                <div class="stat-item">
+                    <div class="text-2xl font-bold text-vibrant-pink counter" data-target="50">0</div>
+                    <div class="text-sm text-gray-500">Clientes Satisfeitos</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-gray-400 text-xl"></i>
+        </div>
+    </section>
+
+    <!-- Seção Sobre - Informações pessoais e experiência -->
+    <section id="about" class="py-20 bg-gradient-to-br from-vibrant-1 to-vibrant-2 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Coluna da esquerda - Imagem e informações pessoais -->
+                <div class="space-y-8">
+                    <!-- Imagem de perfil -->
+                    <div class="relative">
+                        <div class="w-80 h-80 mx-auto relative">
+                            <!-- Imagem placeholder com gradiente -->
+                            <div class="w-full h-full rounded-full bg-gradient-to-br from-vibrant-blue via-vibrant-purple to-vibrant-pink p-1">
+                                <div class="w-full h-full rounded-full bg-white flex items-center justify-center text-6xl">
+                                    🚀
+                                </div>
+                            </div>
+                            <!-- Elementos decorativos -->
+                            <div class="absolute -top-4 -right-4 w-8 h-8 bg-vibrant-blue rounded-full animate-pulse"></div>
+                            <div class="absolute -bottom-4 -left-4 w-6 h-6 bg-vibrant-purple rounded-full animate-pulse animation-delay-1000"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Informações rápidas -->
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-white/50 backdrop-blur-sm rounded-lg p-4 text-center">
+                            <div class="text-2xl font-bold text-vibrant-blue">8+</div>
+                            <div class="text-sm text-gray-600">Anos de Experiência</div>
+                        </div>
+                        <div class="bg-white/50 backdrop-blur-sm rounded-lg p-4 text-center">
+                            <div class="text-2xl font-bold text-vibrant-purple">150+</div>
+                            <div class="text-sm text-gray-600">Projetos Entregues</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Coluna da direita - Conteúdo textual -->
+                <div class="space-y-6">
+                    <div class="inline-flex items-center px-4 py-2 rounded-full bg-vibrant-blue/10 text-vibrant-blue text-sm font-medium">
+                        <i class="fas fa-user mr-2"></i>
+                        Sobre Mim
+                    </div>
+                    
+                    <h2 class="text-4xl font-bold text-gray-900">
+                        Transformando o futuro digital, 
+                        <span class="bg-gradient-to-r from-vibrant-blue to-vibrant-purple bg-clip-text text-transparent">
+                            uma linha de código por vez
+                        </span>
+                    </h2>
+                    
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        Sou um desenvolvedor full stack apaixonado por tecnologia e inovação. Com mais de 8 anos de experiência, 
+                        ajudo empresas a navegar pela transformação digital, criando soluções que impulsionam o crescimento e a eficiência.
+                    </p>
+                    
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        Minha abordagem combina expertise técnica sólida com uma compreensão profunda das necessidades de negócio, 
+                        resultando em produtos digitais que não apenas funcionam perfeitamente, mas também geram valor real.
+                    </p>
+                    
+                    <!-- Lista de habilidades -->
+                    <div class="space-y-4">
+                        <h3 class="text-xl font-semibold text-gray-900">Especialidades:</h3>
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="flex items-center space-x-2">
+                                <i class="fas fa-check text-vibrant-blue"></i>
+                                <span class="text-gray-700">Desenvolvimento Full Stack</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <i class="fas fa-check text-vibrant-blue"></i>
+                                <span class="text-gray-700">Arquitetura de Software</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <i class="fas fa-check text-vibrant-blue"></i>
+                                <span class="text-gray-700">Consultoria Digital</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <i class="fas fa-check text-vibrant-blue"></i>
+                                <span class="text-gray-700">Transformação Digital</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Botão de download do CV -->
+                    <a href="#" class="inline-flex items-center px-6 py-3 bg-vibrant-blue text-white rounded-lg font-medium hover:bg-vibrant-blue-dark transition-colors">
+                        <i class="fas fa-download mr-2"></i>
+                        Download CV
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Serviços - O que ofereço -->
+    <section id="services" class="py-20 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Cabeçalho da seção -->
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center px-4 py-2 rounded-full bg-vibrant-purple/10 text-vibrant-purple text-sm font-medium mb-4">
+                    <i class="fas fa-cogs mr-2"></i>
+                    Serviços
+                </div>
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                    Soluções completas para seu 
+                    <span class="bg-gradient-to-r from-vibrant-purple to-vibrant-pink bg-clip-text text-transparent">
+                        negócio digital
+                    </span>
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Ofereço uma gama completa de serviços para impulsionar sua presença digital e otimizar seus processos de negócio.
+                </p>
+            </div>
+            
+            <!-- Grid de serviços -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Serviço 1: Desenvolvimento Web -->
+                <div class="service-card bg-gradient-to-br from-vibrant-3 to-vibrant-4">
+                    <div class="service-icon">
+                        <i class="fas fa-code text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Desenvolvimento Web</h3>
+                    <p class="text-gray-600 mb-4">
+                        Criação de sites e aplicações web modernas, responsivas e otimizadas para performance e SEO.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>Sites responsivos</li>
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>Aplicações web</li>
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>E-commerce</li>
+                    </ul>
+                </div>
+                
+                <!-- Serviço 2: Aplicações Mobile -->
+                <div class="service-card bg-gradient-to-br from-vibrant-5 to-vibrant-6">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Aplicações Mobile</h3>
+                    <p class="text-gray-600 mb-4">
+                        Desenvolvimento de aplicativos móveis nativos e híbridos para iOS e Android.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>Apps nativos</li>
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>Apps híbridos</li>
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>PWA</li>
+                    </ul>
+                </div>
+                
+                <!-- Serviço 3: Consultoria Digital -->
+                <div class="service-card bg-gradient-to-br from-vibrant-1 to-vibrant-2">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Consultoria Digital</h3>
+                    <p class="text-gray-600 mb-4">
+                        Estratégias personalizadas para transformação digital e otimização de processos.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>Análise de processos</li>
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>Estratégia digital</li>
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>Otimização</li>
+                    </ul>
+                </div>
+                
+                <!-- Serviço 4: Cloud & DevOps -->
+                <div class="service-card bg-gradient-to-br from-vibrant-4 to-vibrant-5">
+                    <div class="service-icon">
+                        <i class="fas fa-cloud text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Cloud & DevOps</h3>
+                    <p class="text-gray-600 mb-4">
+                        Implementação de infraestrutura cloud e práticas DevOps para escalabilidade.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>Infraestrutura cloud</li>
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>CI/CD</li>
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>Monitoramento</li>
+                    </ul>
+                </div>
+                
+                <!-- Serviço 5: Integração de Sistemas -->
+                <div class="service-card bg-gradient-to-br from-vibrant-6 to-vibrant-1">
+                    <div class="service-icon">
+                        <i class="fas fa-plug text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Integração de Sistemas</h3>
+                    <p class="text-gray-600 mb-4">
+                        Conectando diferentes sistemas e APIs para criar fluxos de trabalho eficientes.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>APIs REST</li>
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>Webhooks</li>
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>Automação</li>
+                    </ul>
+                </div>
+                
+                <!-- Serviço 6: Manutenção & Suporte -->
+                <div class="service-card bg-gradient-to-br from-vibrant-2 to-vibrant-3">
+                    <div class="service-icon">
+                        <i class="fas fa-tools text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Manutenção & Suporte</h3>
+                    <p class="text-gray-600 mb-4">
+                        Suporte contínuo e manutenção preventiva para garantir o funcionamento ideal.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>Monitoramento 24/7</li>
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>Atualizações</li>
+                        <li><i class="fas fa-check text-vibrant-blue mr-2"></i>Suporte técnico</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Portfólio - Projetos realizados -->
+    <section id="portfolio" class="py-20 bg-gradient-to-br from-vibrant-2 to-vibrant-3 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Cabeçalho da seção -->
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center px-4 py-2 rounded-full bg-vibrant-pink/10 text-vibrant-pink text-sm font-medium mb-4">
+                    <i class="fas fa-briefcase mr-2"></i>
+                    Portfólio
+                </div>
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                    Projetos que 
+                    <span class="bg-gradient-to-r from-vibrant-pink to-vibrant-orange bg-clip-text text-transparent">
+                        transformaram negócios
+                    </span>
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Uma seleção dos meus trabalhos mais recentes, demonstrando inovação, qualidade e resultados mensuráveis.
+                </p>
+            </div>
+            
+            <!-- Filtros de categoria -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button class="portfolio-filter active" data-filter="all">Todos</button>
+                <button class="portfolio-filter" data-filter="web">Web</button>
+                <button class="portfolio-filter" data-filter="mobile">Mobile</button>
+                <button class="portfolio-filter" data-filter="consulting">Consultoria</button>
+            </div>
+            
+            <!-- Grid de projetos -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Projeto 1 -->
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-card bg-gradient-to-br from-vibrant-4 to-vibrant-5">
+                        <div class="portfolio-image">
+                            <div class="w-full h-48 bg-gradient-to-br from-vibrant-blue to-vibrant-purple rounded-t-lg flex items-center justify-center">
+                                <i class="fas fa-shopping-cart text-4xl text-white"></i>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">E-commerce Premium</h3>
+                            <p class="text-gray-600 mb-4">
+                                Plataforma completa de e-commerce com sistema de pagamentos, gestão de estoque e analytics avançado.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm text-gray-500">2024</span>
+                                <a href="#" class="text-vibrant-blue hover:text-vibrant-blue-dark font-medium">
+                                    Ver projeto <i class="fas fa-arrow-right ml-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projeto 2 -->
+                <div class="portfolio-item" data-category="mobile">
+                    <div class="portfolio-card bg-gradient-to-br from-vibrant-5 to-vibrant-6">
+                        <div class="portfolio-image">
+                            <div class="w-full h-48 bg-gradient-to-br from-vibrant-purple to-vibrant-pink rounded-t-lg flex items-center justify-center">
+                                <i class="fas fa-mobile-alt text-4xl text-white"></i>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">App de Delivery</h3>
+                            <p class="text-gray-600 mb-4">
+                                Aplicativo mobile para delivery com geolocalização, pagamentos e sistema de avaliações.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="tech-tag">React Native</span>
+                                <span class="tech-tag">Firebase</span>
+                                <span class="tech-tag">Stripe</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm text-gray-500">2024</span>
+                                <a href="#" class="text-vibrant-blue hover:text-vibrant-blue-dark font-medium">
+                                    Ver projeto <i class="fas fa-arrow-right ml-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projeto 3 -->
+                <div class="portfolio-item" data-category="consulting">
+                    <div class="portfolio-card bg-gradient-to-br from-vibrant-6 to-vibrant-1">
+                        <div class="portfolio-image">
+                            <div class="w-full h-48 bg-gradient-to-br from-vibrant-pink to-vibrant-orange rounded-t-lg flex items-center justify-center">
+                                <i class="fas fa-chart-line text-4xl text-white"></i>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Transformação Digital</h3>
+                            <p class="text-gray-600 mb-4">
+                                Consultoria completa para transformação digital de empresa tradicional em startup digital.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="tech-tag">Estratégia</span>
+                                <span class="tech-tag">Processos</span>
+                                <span class="tech-tag">Tecnologia</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm text-gray-500">2023</span>
+                                <a href="#" class="text-vibrant-blue hover:text-vibrant-blue-dark font-medium">
+                                    Ver projeto <i class="fas fa-arrow-right ml-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projeto 4 -->
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-card bg-gradient-to-br from-vibrant-1 to-vibrant-2">
+                        <div class="portfolio-image">
+                            <div class="w-full h-48 bg-gradient-to-br from-vibrant-orange to-vibrant-yellow rounded-t-lg flex items-center justify-center">
+                                <i class="fas fa-laptop text-4xl text-white"></i>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Sistema de Gestão</h3>
+                            <p class="text-gray-600 mb-4">
+                                Sistema completo de gestão empresarial com módulos de RH, financeiro e operacional.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">Laravel</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm text-gray-500">2023</span>
+                                <a href="#" class="text-vibrant-blue hover:text-vibrant-blue-dark font-medium">
+                                    Ver projeto <i class="fas fa-arrow-right ml-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projeto 5 -->
+                <div class="portfolio-item" data-category="mobile">
+                    <div class="portfolio-card bg-gradient-to-br from-vibrant-2 to-vibrant-3">
+                        <div class="portfolio-image">
+                            <div class="w-full h-48 bg-gradient-to-br from-vibrant-yellow to-vibrant-green rounded-t-lg flex items-center justify-center">
+                                <i class="fas fa-heartbeat text-4xl text-white"></i>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">App de Saúde</h3>
+                            <p class="text-gray-600 mb-4">
+                                Aplicativo para monitoramento de saúde com integração com wearables e telemedicina.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="tech-tag">Flutter</span>
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">AWS</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm text-gray-500">2023</span>
+                                <a href="#" class="text-vibrant-blue hover:text-vibrant-blue-dark font-medium">
+                                    Ver projeto <i class="fas fa-arrow-right ml-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projeto 6 -->
+                <div class="portfolio-item" data-category="consulting">
+                    <div class="portfolio-card bg-gradient-to-br from-vibrant-3 to-vibrant-4">
+                        <div class="portfolio-image">
+                            <div class="w-full h-48 bg-gradient-to-br from-vibrant-green to-vibrant-blue rounded-t-lg flex items-center justify-center">
+                                <i class="fas fa-cogs text-4xl text-white"></i>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Automação Industrial</h3>
+                            <p class="text-gray-600 mb-4">
+                                Projeto de automação e digitalização de processos industriais com IoT e analytics.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="tech-tag">IoT</span>
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Azure</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm text-gray-500">2022</span>
+                                <a href="#" class="text-vibrant-blue hover:text-vibrant-blue-dark font-medium">
+                                    Ver projeto <i class="fas fa-arrow-right ml-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato - Formulário e informações -->
+    <section id="contact" class="py-20 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Cabeçalho da seção -->
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center px-4 py-2 rounded-full bg-vibrant-blue/10 text-vibrant-blue text-sm font-medium mb-4">
+                    <i class="fas fa-envelope mr-2"></i>
+                    Contato
+                </div>
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                    Vamos trabalhar 
+                    <span class="bg-gradient-to-r from-vibrant-blue to-vibrant-purple bg-clip-text text-transparent">
+                        juntos?
+                    </span>
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Pronto para transformar sua ideia em realidade? Entre em contato e vamos discutir como posso ajudar seu projeto.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Coluna da esquerda - Informações de contato -->
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Informações de Contato</h3>
+                        <p class="text-lg text-gray-600 mb-8">
+                            Estou sempre disponível para discutir novos projetos e oportunidades de colaboração. 
+                            Não hesite em entrar em contato!
+                        </p>
+                    </div>
+                    
+                    <!-- Lista de contatos -->
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-vibrant-blue/10 rounded-lg flex items-center justify-center">
+                                <i class="fas fa-envelope text-vibrant-blue"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Email</h4>
+                                <p class="text-gray-600">contato@wellevelton.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-vibrant-purple/10 rounded-lg flex items-center justify-center">
+                                <i class="fas fa-phone text-vibrant-purple"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Telefone</h4>
+                                <p class="text-gray-600">+55 (11) 99999-9999</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-vibrant-pink/10 rounded-lg flex items-center justify-center">
+                                <i class="fas fa-map-marker-alt text-vibrant-pink"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Localização</h4>
+                                <p class="text-gray-600">São Paulo, Brasil</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Redes sociais -->
+                    <div>
+                        <h4 class="font-semibold text-gray-900 mb-4">Redes Sociais</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="social-link">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Coluna da direita - Formulário -->
+                <div class="bg-gradient-to-br from-vibrant-1 to-vibrant-2 rounded-2xl p-8">
+                    <form id="contactForm" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Nome</label>
+                                <input type="text" id="name" name="name" required 
+                                       class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-vibrant-blue focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                                <input type="email" id="email" name="email" required 
+                                       class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-vibrant-blue focus:border-transparent">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-gray-700 mb-2">Assunto</label>
+                            <input type="text" id="subject" name="subject" required 
+                                   class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-vibrant-blue focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Mensagem</label>
+                            <textarea id="message" name="message" rows="5" required 
+                                      class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-vibrant-blue focus:border-transparent resize-none"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary w-full">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Rodapé da página -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Coluna 1 - Logo e descrição -->
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl font-bold bg-gradient-to-r from-vibrant-blue to-vibrant-purple bg-clip-text text-transparent mb-4">
+                        Wellevelton
+                    </h3>
+                    <p class="text-gray-400 mb-6 max-w-md">
+                        Transformando ideias em soluções digitais inovadoras. Especialista em desenvolvimento web, 
+                        consultoria tecnológica e estratégias de transformação digital.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-vibrant-blue transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-vibrant-blue transition-colors">
+                            <i class="fab fa-github text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-vibrant-blue transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Coluna 2 - Links rápidos -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition-colors">Início</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition-colors">Sobre</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Serviços</a></li>
+                        <li><a href="#portfolio" class="text-gray-400 hover:text-white transition-colors">Portfólio</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition-colors">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Coluna 3 - Serviços -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Serviços</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Desenvolvimento Web</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Aplicações Mobile</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Consultoria Digital</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Cloud & DevOps</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Linha divisória -->
+            <div class="border-t border-gray-800 mt-8 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm">
+                        © 2024 Wellevelton. Todos os direitos reservados.
+                    </p>
+                    <div class="flex space-x-6 mt-4 md:mt-0">
+                        <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Política de Privacidade</a>
+                        <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Termos de Uso</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão "Voltar ao topo" -->
+    <button id="backToTop" class="fixed bottom-8 right-8 bg-vibrant-blue text-white p-3 rounded-full shadow-lg hover:bg-vibrant-blue-dark transition-all duration-300 opacity-0 invisible">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Container para notificações -->
+    <div id="notificationContainer" class="fixed top-4 right-4 z-50"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html> 
